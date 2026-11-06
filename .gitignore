@@ -1,0 +1,42 @@
+﻿# .NET
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Node.js
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Database and local files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+backup_quality_revision_20261104_184448/
+
+# Certificates
+*.pfx
+*.p12
+*.key
+
+
+# Backup and temporary source copies
+*.bak
+*.backup*
+*.before-*
+*.before_*
